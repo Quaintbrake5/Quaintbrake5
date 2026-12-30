@@ -97,16 +97,16 @@ Managing secure repositories, version branches, custom workflows, and unified de
 ## 📈 System Metrics & Insights
 
 *(Balancing rigorous academic technical programs with active industrial enterprise software implementation.)*
-┌────────────────────────────────────────────────────────────────────────┐
-│  SYSTEM TELEMETRY & PRODUCTION METRICS                                 │
-├────────────────────────────────────────────────────────────────────────┤
-│  • Deployment Status  : Active                                         │
-│  • Workflow Engine    : Spec-Driven / Agentic Architecture             │
-│  • Primary Backend    : Python (FastAPI)                               │
-│  • Primary Frontend   : React (Vite / TypeScript)                      │
-│  • Database Cluster   : PostgreSQL + MongoDB                           │
-│  • Execution Focus    : Full-Stack Systems / Local AI Orchestration    │
-└────────────────────────────────────────────────────────────────────────┘
+
+| Metric | Value |
+| :--- | :--- |
+| Deployment Status | Active |
+| Workflow Engine | Spec-Driven / Agentic Architecture |
+| Primary Backend | Python (FastAPI) |
+| Primary Frontend | React (Vite / TypeScript) |
+| Database Cluster | PostgreSQL + MongoDB |
+| Execution Focus | Full-Stack Systems / Local AI Orchestration |
+
 
 
 | Metric | Status / Target | Optimization |
