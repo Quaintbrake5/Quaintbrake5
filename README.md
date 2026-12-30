@@ -102,7 +102,7 @@ Managing secure repositories, version branches, custom workflows, and unified de
 | :--- | :--- |
 | Deployment Status | Active |
 | Workflow Engine | Spec-Driven / Agentic Architecture |
-| Primary Backend | Python (FastAPI) |
+| Primary Backend | Python (FastAPI (Django if building to scale) |
 | Primary Frontend | React (Vite / TypeScript) |
 | Database Cluster | PostgreSQL + MongoDB |
 | Execution Focus | Full-Stack Systems / Local AI Orchestration |
